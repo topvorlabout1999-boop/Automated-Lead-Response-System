@@ -1,0 +1,7 @@
+﻿id,lead_id,name,email,phone,interest,budget,urgency,message,source,lead_status
+2,2,Anan,anan@example.com,2055510002,Website,150.0,medium,I want to build a small business website,Google Form,Warm
+5,5,Noy,noy@example.com,2055510005,Web Scraping,120.0,medium,I need product data from a website,Website,Warm
+1,1,Mina,mina@example.com,2055510001,Automation Bot,500.0,high,I need this system this week,Facebook,Hot
+4,4,Sarah,sarah@example.com,2055510004,API Integration,300.0,high,Need to connect two systems urgently,Facebook,Hot
+3,3,David,david@example.com,2055510003,Excel Report,80.0,low,Just checking price for report automation,Website,Cold
+6,6,Ken,ken@example.com,2055510006,Automation Bot,50.0,low,I am only asking for information,Google Form    ,Cold

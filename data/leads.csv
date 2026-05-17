@@ -1,0 +1,7 @@
+lead_id,name,email,phone,interest,budget,urgency,message,source
+1,Mina,mina@example.com,02055510001,Automation Bot,500,high,I need this system this week,Facebook
+2,Anan,anan@example.com,02055510002,Website,150,medium,I want to build a small business website,Google Form
+3,David,david@example.com,02055510003,Excel Report,80,low,Just checking price for report automation,Website
+4,Sarah,sarah@example.com,02055510004,API Integration,300,high,Need to connect two systems urgently,Facebook
+5,Noy,noy@example.com,02055510005,Web Scraping,120,medium,I need product data from a website,Website
+6,Ken,ken@example.com,02055510006,Automation Bot,50,low,I am only asking for information,Google Form    
